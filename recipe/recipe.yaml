@@ -1,5 +1,5 @@
 context:
-  version: "2.2.0"
+  version: "2.3.0"
 
 package:
   name: dart-sass
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/sass/dart-sass/archive/refs/tags/${{ version }}.tar.gz
-  sha256: f2e7df29505f0420769accae34896b5def0b4b543dbdadd37abcf10c78cb0925
+  sha256: cd7cc45b865709b8079dec380af1dd2479cc073a943ee0deb94e97067c4c53c7
 
 build:
   number: 0
