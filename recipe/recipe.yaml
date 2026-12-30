@@ -10,7 +10,7 @@ source:
   sha256: cd7cc45b865709b8079dec380af1dd2479cc073a943ee0deb94e97067c4c53c7
 
 build:
-  number: 0
+  number: 1
   dynamic_linking:
     binary_relocation: false
   skip:
